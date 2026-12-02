@@ -19,9 +19,9 @@ TagManager:
   - Ship
   - Bullet
   - Alien
-  - 
-  - 
-  - 
+  - Player
+  - Box
+  - Ground
   - 
   - 
   - 

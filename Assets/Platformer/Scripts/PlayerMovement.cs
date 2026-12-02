@@ -14,10 +14,13 @@ public class PlayerMovement : MonoBehaviour
 
     Rigidbody2D rbody;
 
+    Vector2 startPosition;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rbody = GetComponent<Rigidbody2D>();
+        startPosition = transform.position;
     }
 
     // Update is called once per frame
@@ -73,5 +76,11 @@ public class PlayerMovement : MonoBehaviour
         {
             grounded = true;
         }        
+    }
+
+    public void ResetPlayer()
+    {
+        transform.position = startPosition;
+        rbody.linearVelocity = Vector2.zero;
     }
 }
